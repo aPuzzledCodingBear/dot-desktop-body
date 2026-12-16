@@ -1,0 +1,40 @@
+40 deg: screen center Y=-34.20, Z=168.14, bottom above deck=50.14 mm
+58 deg: screen center Y=-9.17, Z=189.89, bottom above deck=71.89 mm
+76 deg: screen center Y=21.36, Z=202.85, bottom above deck=84.85 mm
+Cable span 54.8..91.2 mm, min drive gap 17.0 mm
+Link gap >= 5.85 mm. Lateral shell gap 2.5 mm
+Flap to active area projected gap >= 23.59 mm
+Closed window axial grid covered. Light leaks and field of view untested.
+STLs: valid single solids, positive watertight volume, assembly AABB under 250 mm per axis
+01_Cowl  print  [156.0, 78.5, 182.0] mm  200.91 cm3
+02_Face  sheet  [155.0, 1.5, 181.0] mm  39.39 cm3
+03_Clear  sheet  [19.6, 1.5, 19.6] mm  0.45 cm3
+04_DisplayCradle  print  [120.99, 10.0, 120.97] mm  17.26 cm3
+05_LCD  ref  [114.99, 17.1, 114.97] mm  177.62 cm3
+Smile-1  graphic  [24.16, 0.18, 11.08] mm  0.02 cm3
+Smile1  graphic  [24.16, 0.18, 11.08] mm  0.02 cm3
+06_CameraCup  print  [44.0, 30.0, 40.0] mm  11.47 cm3
+07_UVC  ref  [38.0, 26.0, 38.0] mm  7.71 cm3
+08_Ear-1  print  [6.0, 9.0, 9.0] mm  0.41 cm3
+08_Ear1  print  [6.0, 9.0, 9.0] mm  0.41 cm3
+09_Pin  ref  [43.0, 2.0, 2.0] mm  0.14 cm3
+10_Shutter  print  [28.0, 6.0, 30.5] mm  2.73 cm3
+11_Base  print  [206.0, 190.0, 42.0] mm  172.31 cm3
+12_Sole  print  [205.0, 189.0, 3.0] mm  109.27 cm3
+13_MicCut  ref  [12.0, 14.0, 16.0] mm  2.64 cm3
+15_Link-1_35  print  [9.0, 97.21, 84.14] mm  16.08 cm3
+16_Stub-1_35  ref  [25.0, 8.0, 8.0] mm  1.26 cm3
+15_Link-1_69  print  [9.0, 97.21, 84.14] mm  16.08 cm3
+16_Stub-1_69  ref  [25.0, 8.0, 8.0] mm  1.26 cm3
+14_BearingStand-1  print  [10.0, 54.0, 28.0] mm  13.53 cm3
+17_FreePin-1  ref  [28.0, 8.0, 8.0] mm  1.41 cm3
+15_Link1_35  print  [9.0, 97.21, 84.14] mm  16.08 cm3
+16_Stub1_35  ref  [25.0, 8.0, 8.0] mm  1.26 cm3
+15_Link1_69  print  [9.0, 97.21, 84.14] mm  16.08 cm3
+16_Stub1_69  ref  [25.0, 8.0, 8.0] mm  1.26 cm3
+14_BearingStand1  print  [10.0, 54.0, 28.0] mm  13.53 cm3
+17_FreePin1  ref  [28.0, 8.0, 8.0] mm  1.41 cm3
+18_Drive  ref  [188.0, 8.0, 8.0] mm  9.45 cm3
+19_MotorBlank  print  [76.0, 52.0, 4.0] mm  15.58 cm3
+20_DriveSpace  ref  [72.0, 32.0, 32.0] mm  72.18 cm3
+21_PulleySpace  ref  [10.0, 24.0, 23.99] mm  4.02 cm3
