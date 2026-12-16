@@ -1,0 +1,127 @@
+54 articulated poses + 2 base poses. 551 unique AABB candidates. 0 intersections > 0.01 mm3
+CAD units mm. Envelope includes the full path of the shutter.
+B5.step STEP reimport: 102 valid assembly components
+Cartridge.step STEP reimport: 5 valid assembly components
+wrist solid stock volume 135.26 cc
+fork solid stock volume 162.12 cc
+head solid stock volume 250.45 cc
+lid solid stock volume 2.73 cc
+talk (0, -400, 400) at lift 43, base 0: pan 0.000, pitch -3.643, residual 0.00000
+side (260, -570, 430) at lift 43, base 0: pan 26.524, pitch -5.137, residual 0.00000
+table (0, -1300, 30) at lift 43, base 0: pan 0.000, pitch 15.532, residual 0.00000
+Near target after +24 base: relative pan -27.217, pitch -3.594; equal opposite pan misses by 19.961 mm
+637 loom poses: centerline length 371.008..410.662, min cubic bend 19.90, fixed elbows R18; closest sampled surface clearance (3.99506231478847, '01_Cowl', 43, -30, -17)
+Minimum shutter margin over display 23.59 mm. Closed axis projection covered.
+All-angle enclosure upper bounds R 201.25 mm, Z 561.00 mm
+Head bottom vs fork beam >= 8.97 mm; fork undersurface over bridge 7 mm excluding spindle and intentional stops
+Link gap 6.01 mm; arm to bridge side gap 5 mm; pinch points present
+Axial service check after disconnection: 24x16 plug in 30 bore, radial allowance 0.58 mm; cartridge drive tab radius 24.58 in 30 floor hole
+2166 samples, minimum bridge-drive clearance to hood 33.66 mm, near target error max 0.000000 mm
+Lift worst static 2.145 Nm; 2x at motor gearbox via 90% belt 2.384 Nm, load brake horizontal 2x 5.866 Nm
+Brake normal per pad 488.9 N. Belt tension delta 149.8 N
+Pitch at 1 kg and residual 8 mm plus .02 Nm loom, 2x 0.197 Nm
+Head yaw at 1.6 kg R.13 alpha 1 plus .05 Nm drag 2x 0.154 Nm
+Base yaw I<=4.5*.21^2 alpha 1 + .3 Nm, 2x motor 0.281 Nm
+Static support margin 67.97 mm; lateral tip force at 570 mm 8.07 N
+P_stop-1  ref  head  0.22 cc
+P_stop1  ref  head  0.22 cc
+01_Cowl  make  head  195.83 cc
+02_Face  sheet  head  39.39 cc
+03_Clear  sheet  head  0.45 cc
+04_DisplayCradle  make  head  17.26 cc
+05_LCD  ref  head  177.62 cc
+Smile-1  graphic  head  0.02 cc
+Smile1  graphic  head  0.02 cc
+06_CameraCup  make  head  11.47 cc
+07_UVC  ref  head  7.71 cc
+08_Ear-1  make  head  0.41 cc
+08_Ear1  make  head  0.41 cc
+09_Pin  ref  head  0.14 cc
+10_Shutter  make  lid  2.73 cc
+P_XC330  ref  head  17.59 cc
+P_saddle  make  head  10.31 cc
+P_horn  ref  fork  1.7 cc
+H_XC330  ref  wrist  17.59 cc
+H_saddle  make  wrist  10.31 cc
+H_horn  ref  fork  1.7 cc
+P_seat-1  make  head  7.38 cc
+P_6804_-1  ref  head  3.43 cc
+P_axle-1  make  fork  9.8 cc
+Fork-1  make  fork  35.72 cc
+P_lock-1  ref  fork  0.35 cc
+P_seat1  make  head  7.38 cc
+P_6804_1  ref  head  3.43 cc
+P_axle1  make  fork  9.35 cc
+P_bumper  ref  fork  0.27 cc
+Fork1  make  fork  35.59 cc
+P_lock1  ref  fork  0.35 cc
+H_stop-1  ref  wrist  0.24 cc
+H_stop1  ref  wrist  0.24 cc
+H_lug  ref  fork  0.24 cc
+H_6805  ref  wrist  4.09 cc
+H_spindle  make  fork  8.09 cc
+H_beam  make  fork  63.57 cc
+H_bridge  make  wrist  124.95 cc
+Audio_fixed  ref  fixed  8.62 cc
+Audio_seal  ref  fixed  0.55 cc
+Y_plinth  make  fixed  717.12 cc
+Mic_isolator  ref  fixed  4.23 cc
+Y_PG27  ref  fixed  107.45 cc
+Y_mount  make  fixed  8.17 cc
+Y_D8  ref  basePinion  0.95 cc
+Y_post-1  make  fixed  16.57 cc
+Y_post1  make  fixed  16.57 cc
+Y_pinion  make  basePinion  9.85 cc
+Y_outerSeat  make  fixed  19.98 cc
+Y_6816  ref  fixed  28.27 cc
+Y_annulus  make  deck  192.51 cc
+CoreSeat  make  fixed  59.0 cc
+AntiRotation  ref  fixed  0.3 cc
+LimitedGrommet  make  fixed  17.31 cc
+LoomCore  ref  fixed  17.09 cc
+Y_anchor  make  fixed  5.5 cc
+Y_pin  ref  fixed  1.11 cc
+Y_stop-1  ref  deck  1.01 cc
+Y_stop1  ref  deck  1.01 cc
+L_pillar-1  make  deck  34.71 cc
+L_6001_-1  ref  deck  4.02 cc
+Link-1_24  make  arm24  32.97 cc
+TopPin-1_24  ref  wrist  1.31 cc
+TopBush-1_24  ref  wrist  1.04 cc
+Key-1  ref  arm24  0.16 cc
+Link-1_68  make  arm68  32.65 cc
+TopPin-1_68  ref  wrist  1.31 cc
+TopBush-1_68  ref  wrist  1.04 cc
+RearStud-1  ref  deck  1.71 cc
+RearBush-1  ref  deck  1.04 cc
+L_stop26  ref  deck  0.4 cc
+L_stop90  ref  deck  0.4 cc
+L_pillar1  make  deck  34.26 cc
+L_6001_1  ref  deck  4.02 cc
+L_lug  ref  arm24  0.23 cc
+Link1_24  make  arm24  34.98 cc
+TopPin1_24  ref  wrist  1.31 cc
+TopBush1_24  ref  wrist  1.04 cc
+Key1  ref  arm24  0.26 cc
+Link1_68  make  arm68  32.65 cc
+TopPin1_68  ref  wrist  1.31 cc
+TopBush1_68  ref  wrist  1.04 cc
+RearStud1  ref  deck  1.71 cc
+RearBush1  ref  deck  1.04 cc
+Spline56  ref  arm24  0.22 cc
+Spline-55  ref  arm24  0.16 cc
+L_live  make  arm24  25.15 cc
+L_PG27  ref  deck  107.45 cc
+L_mount  make  deck  16.35 cc
+L_D8  ref  pinion  0.95 cc
+Y_turntable  make  deck  412.78 cc
+L_wheel0  make  pinion  9.31 cc
+L_wheel1  make  arm24  34.39 cc
+L_belt  ref  deck  4.87 cc
+L_rotor  make  arm24  28.98 cc
+L_pad-1  ref  deck  0.57 cc
+L_pad1  ref  deck  0.57 cc
+L_brake_bridge  make  deck  13.3 cc
+L_6900  ref  deck  1.81 cc
+L_nose  make  deck  9.45 cc
+L_hood  make  deck  146.4 cc
