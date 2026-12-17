@@ -1,0 +1,15 @@
+PLA gross g 3661.9918154693232
+4 arms g 356.96348178188725
+Brake assumption g 500 mass by group g {'arm24': 619.96, 'arm68': 157.25, 'basePinion': 19.36, 'deck': 2677.36, 'fixed': 3920.27, 'fork': 420.17, 'head': 719.98, 'lid': 3.38, 'pinion': 115.98, 'wrist': 524.31}
+Upper kg 1.6678454428898768 upper + 150 g harness and unmodelled hardware kg 1.8178454428898767
+sample count 882 total kg 9.328009475165294 max COM radial mm 14.573252795183356 Z range 135.8946719602953 144.36649180944872 min tip N at 608, board unrestrained 24.75706370918843
+Max upper lateral offset mm 6.054128560798688 head gravity moment upper bound Nm 0.1471366322118967
+Max lift static Nm 1.9085999014302704 horizontal x2 Nm 5.219362114951362
+Brake assumption g 1200 mass by group g {'arm24': 619.96, 'arm68': 157.25, 'basePinion': 19.36, 'deck': 3377.36, 'fixed': 3920.27, 'fork': 420.17, 'head': 719.98, 'lid': 3.38, 'pinion': 115.98, 'wrist': 524.31}
+Upper kg 1.6678454428898768 upper + 150 g harness and unmodelled hardware kg 1.8178454428898767
+sample count 882 total kg 10.028009475165295 max COM radial mm 12.231645429577084 Z range 138.34518118136444 146.2256300401838 min tip N at 608, board unrestrained 27.11727845587963
+Max upper lateral offset mm 6.054128560798688 head gravity moment upper bound Nm 0.1471366322118967
+Max lift static Nm 1.9085999014302704 horizontal x2 Nm 5.219362114951362
+upper kg 1.8178454428898767 shoulder stop Nm 2.108374795023532 PG27 Nm 1.1713193305686287 double static Nm 5.219362114951362 free angle in 20ms deg 1.4711109580984711 fall J 0.8597178883365001 4.8 linear one post N 358.2157868068751
+upper kg 2.108 shoulder stop Nm 2.4084222807621165 PG27 Nm 1.338012378201176 double static Nm 5.959430328316441 free angle in 20ms deg 1.4668198958009246 fall J 0.9816425482098201 4.8 linear one post N 409.01772842075843
+upper kg 2.52 shoulder stop Nm 2.8344695755401874 PG27 Nm 1.5747053197445484 double static Nm 7.010277528316442 free angle in 20ms deg 1.4623278213849866 fall J 1.154767383360153 4.8 linear one post N 481.1530764000638

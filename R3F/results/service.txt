@@ -1,0 +1,45 @@
+Gear23 / Jack_stand46 gap mm 10.5000
+Gear23 / Jack_stand80 gap mm 4.5000
+Gear23 / L_hood gap mm 3.0000
+Gear23 / Y_turntable gap mm 32.0235
+Gear46 / Jack_stand46 gap mm 10.7021
+Gear46 / Jack_stand80 gap mm 4.9532
+Gear46 / L_hood gap mm 3.0420
+Gear46 / Y_turntable gap mm 9.0000
+L_live / ArmFlange1 gap mm 0.0000
+WristFork1 / H_bridge gap mm 0.0000
+Jack_10 / Jack_coupler gap mm 0.1000
+Jack_10 / Jack_6900_80 gap mm 0.0000
+Jack_10 / Brake_post1 gap mm 2.5000
+Jack_stand80 / L_hood gap mm 0.5000
+Jack_stand80 / Brake_post1 gap mm 2.5000
+L_hood / Brake_post1 gap mm 0.5000
+Hub23 / Jack_stand46 gap mm 2.5000
+GearM4_46_45 / L_hood gap mm 1.3000
+GearM4_23_45 / Jack_stand80 gap mm 1.3000
+Main shaft span -125 to +125, plain D12, bearing centres +/-84, arms outer face +/-126.
+Jack D10 X29.5..83.5, centres 46/80, coupler end 42; projection beyond last bearing 0.5.
+FrontLeftInner checked closed mesh, one connected body
+FrontInner checked closed mesh, one connected body
+FrontOuter checked closed mesh, one connected body
+RearInner checked closed mesh, one connected body
+RearOuter checked closed mesh, one connected body
+Gear23 checked closed mesh, one connected body
+Gear46 checked closed mesh, one connected body
+HandJig checked closed mesh, one connected body
+Clevis16 checked closed mesh, one connected body
+Sleeve16 checked closed mesh, one connected body
+Clevis20 checked closed mesh, one connected body
+Sleeve20 checked closed mesh, one connected body
+LCDstrap1 checked closed mesh, one connected body
+LCDstrap-1 checked closed mesh, one connected body
+01_Back checked closed mesh, one connected body
+01_Cowl checked closed mesh, one connected body
+04_DisplayCradle checked closed mesh, one connected body
+06_CameraCup checked closed mesh, one connected body
+08_Ear1 checked closed mesh, one connected body
+10_Shutter checked closed mesh, one connected body
+P_seat1 checked closed mesh, one connected body
+Fork1 checked closed mesh, one connected body
+Fork-1 checked closed mesh, one connected body
+Spreader1 checked closed mesh, one connected body
