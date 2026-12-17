@@ -2,7 +2,7 @@
 
 **只放行独立无载手动试配。** 整机为设计核对 STEP。夹紧接口、结构接缝、制动、独立捕获及防夹仍有缺口，禁止按总装直接备齐零件、挂头、自由下落或通电。未下单、未联系厂商、未实际打印。
 
-[上海采购表](BOM.md) · [CSV](BOM.csv) · [9 种试件 STL](bench/) · [整机 STEP](B5-R3.step) · [参数化源码](model.py) · [实际零件表](routes.csv) · [计算结果](results/)
+[上海双语采购表 / Shanghai BOM](BOM.md) · [中英对照 / Bilingual CSV](BOM.csv) · [9 种试件 STL](bench/) · [整机 STEP](B5-R3.step) · [参数化源码](model.py) · [实际零件表](routes.csv) · [计算结果](results/)
 
 ![整机 CAD](images/Dot-R3.png)
 ![齿轮、双剪与样件](images/Dot-R3-parts.png)
