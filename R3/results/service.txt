@@ -1,0 +1,27 @@
+Gear23 / Jack_stand46 gap mm 2.5000
+Gear23 / Jack_stand70 gap mm 2.5000
+Gear23 / L_hood gap mm 8.6556
+Gear23 / Y_turntable gap mm 32.0235
+Gear46 / Jack_stand46 gap mm 3.2457
+Gear46 / Jack_stand70 gap mm 3.2457
+Gear46 / L_hood gap mm 4.5000
+Gear46 / Y_turntable gap mm 9.0000
+TopPin1_68 / SideGuard1 gap mm 4.5000
+RearStud1 / SideGuard1 gap mm 4.5000
+WristFork1 / SideGuard1 gap mm 6.5000
+L_pillar1 / SideGuard1 gap mm 0.0000
+L_live / ArmFlange1 gap mm 0.0000
+WristFork1 / H_bridge gap mm 0.0000
+Jack_10 / Jack_coupler gap mm 0.1000
+Jack_10 / Jack_6900_70 gap mm 0.0000
+Main shaft span -125 to +125, plain D12, bearing centres +/-84, arms outer face +/-126.
+Jack D10 X30..75, centres 46/70, coupler end 42; projection beyond last bearing 2.
+Gear23 checked closed mesh, one connected body
+Gear46 checked closed mesh, one connected body
+HandJig checked closed mesh, one connected body
+Clevis16 checked closed mesh, one connected body
+Clevis20 checked closed mesh, one connected body
+Sleeve16 checked closed mesh, one connected body
+Sleeve20 checked closed mesh, one connected body
+FrontHalf checked closed mesh, one connected body
+RearHalf checked closed mesh, one connected body

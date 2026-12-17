@@ -1,0 +1,18 @@
+54 articulated poses + 2 base poses. 1033 unique AABB candidates. 0 intersections > 0.01 mm3
+12 mixed poses. Cumulative 2683 Boolean checks and 0 hits
+CAD units mm. Envelope includes the full path of the shutter.
+B5-R3.step STEP reimport: 161 valid assembly components
+wrist solid stock volume 236.62 cc
+fork solid stock volume 164.56 cc
+head solid stock volume 255.94 cc
+lid solid stock volume 2.73 cc
+637 loom poses: centerline length 399.291..437.815, min cubic bend 22.01, fixed elbows R18; closest sampled surface clearance (3.99506231478847, '01_Cowl', 43, -30, -17)
+Minimum shutter margin over display 23.59 mm. Closed axis projection covered.
+All-angle enclosure upper bounds R 202.53 mm, Z 578.00 mm
+Head bottom vs fork beam >= 8.97 mm; fork undersurface over bridge 7 mm excluding spindle and intentional stops
+Axial link separation 6 mm. Pinch hazard remains.
+Axial service check after disconnection: 24x16 plug in 30 bore, radial allowance 0.58 mm; cartridge drive tab radius 24.58 in 30 floor hole
+Extra catch approach: 43, 42, 41.8 deg clear before intentional contact
+Buffer contact 41.712 deg, hard backup 38.937 deg. Seven poses before backup without compliant pads. 3465 total Boolean checks.
+Bridge motor vs hood low 15.66 mm
+Separate gear phase test required. Guard radius bound 200 mm, catch path up to Z597.
