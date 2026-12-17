@@ -1,0 +1,2 @@
+1301-0016-0010 bore 10, pilot 14, 16 square four D4 axes, axial 9.010, sampled radial max 19.912 mm
+1301-0016-0012 bore 12, pilot 14, 16 square four D4 axes, axial 10.010, sampled radial max 19.911 mm

@@ -1,0 +1,7 @@
+Station STEP 13 valid keepouts. No design rating.
+2058 poses, two straight lines; local AABB +5 mm hits [] excluding eye hardware.
+Top-of-eye length mm 269.35..320.81; tilt from vertical max 21.47 deg.
+Sampled whole including board max abs XYZ mm [240.0, 190.0, 563.94].
+Fixed board +/-240 x +/-190 rests on floor. Post inner X251. Walls +/-290 x +/-265.
+Against moving R203 Z578: post >=48, side >=87, end >=62, reel vertical >=37 mm.
+No connectors, slack, clamp bodies, cable exits, fasteners or access door modeled.
