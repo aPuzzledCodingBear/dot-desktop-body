@@ -1,0 +1,22 @@
+Counter({'BUY': 69, 'LPBF': 33, 'PLA': 10, 'SHAFT': 5, 'TBD': 2})
+Bridge stock contains finished blank. Added volume cc 7.583
+Vertical service gauge D8, underside depth 100, y -10 at neutral ['Y_plinth']
+With turntable removed: clear
+Vertical service gauge D8, underside depth 100, y 58 at neutral ['Y_plinth']
+With turntable removed: clear
+04_DisplayCradle 01_Cowl gap mm 0.0
+04_DisplayCradle 06_CameraCup gap mm 0.0
+Brake_blank Y_turntable gap mm 0.0
+Brake assumption g 500 mass by group g {'arm24': 497.88, 'arm68': 174.35, 'basePinion': 34.06, 'deck': 3902.57, 'fixed': 3058.86, 'fork': 613.19, 'head': 853.31, 'lid': 3.38, 'pinion': 88.95, 'wrist': 488.42}
+Upper kg 1.958299485710909 upper + 150 g harness and unmodelled hardware kg 2.108299485710909
+sample count 882 total kg 9.864960637097695 max COM radial mm 16.165894084060817 Z range 157.99484488938543 167.06644781894562 min tip N at 590 13.524274325843868
+Max upper lateral offset mm 5.777177091511533 head gravity moment upper bound Nm 0.15824941622204058
+Max lift static Nm 2.1510077303979758 horizontal x2 Nm 5.882263877617032
+Brake assumption g 1200 mass by group g {'arm24': 497.88, 'arm68': 174.35, 'basePinion': 34.06, 'deck': 4602.57, 'fixed': 3058.86, 'fork': 613.19, 'head': 853.31, 'lid': 3.38, 'pinion': 88.95, 'wrist': 488.42}
+Upper kg 1.958299485710909 upper + 150 g harness and unmodelled hardware kg 2.108299485710909
+sample count 882 total kg 10.564960637097697 max COM radial mm 13.74625425389108 Z range 158.85652425480245 167.32707221891445 min tip N at 590 15.041453571648958
+Max upper lateral offset mm 5.777177091511533 head gravity moment upper bound Nm 0.15824941622204058
+Max lift static Nm 2.1510077303979758 horizontal x2 Nm 5.882263877617032
+11.2 Nm foot couple N 164.7058823529412 M4 MPa 18.75921211309125 under-head MPa 7.294262353469986
+2.1kg brake delay and catch see previous report. 2.52 kg upper plus 0.4 kg links:
+free angle in 20ms deg 1.459410101220973 fall J 1.142819243387311 4.8 linear one post N 476.174684744713
