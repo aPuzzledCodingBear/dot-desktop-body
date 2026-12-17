@@ -6,6 +6,8 @@
 > R1 是 52 mm 方形四孔、45 mm 轴向占位。[mayr 图册第4页](https://www.mayr.com/produkte/dokumentationen/bremsen/roba-stop-m/k_891_v18_en_14_04_2021.pdf#page=4)及[手册表2](https://www.mayr.com/produkte/dokumentationen/bremsen/roba-stop-m/b.8.1.en.pdf#page=9)的直装接口为 Ø72 节圆、3×120°、3×M4。图册一种法兰变体 L4=47.5 mm，不能将其与直装孔系拼用。取得完整订货码对应图纸后，须重画桥板并复核摩擦面、轮毂、出线、轴向堆叠、螺纹及干涉。
 >
 > [手册表7](https://www.mayr.com/produkte/dokumentationen/bremsen/roba-stop-m/b.8.1.en.pdf#page=11)磨合后标称8 N·m，−20% 至 +40% 即6.4–11.2 N·m。按水平两倍静载与0.20 kg 等效臂重，下限对应上部约2.31 kg。2.52 kg 需6.94 N·m，低公差边不满足。承力侧至少筛查11.2 N·m。原四孔8 N·m 计算只作历史对照。动态冲击、响应和摩擦功须独立验证，仍缺独立防坠与防夹。
+>
+> [查看三孔接口、11.2 N·m 有限元复算和下一版验收条件](BRAKE.md)。
 
 [返回分析](README.md) · [原四轴清单](../B5/BOM.md)。下表覆盖升降与装屏改动，冲突项按此页暂停。所有价格、库存、交期及大陆渠道具体可发货尾码均未核。厂商数据用于筛选，未询价、未下单。[米思米中国 NSK 入口](https://www.misumi.com.cn/pr/vona/mech/nsk202002/)供核对大陆渠道。尺寸 mm，扭矩 N·m。
 
