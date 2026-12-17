@@ -1,0 +1,20 @@
+# B5-R1 采购复核 · 单台增改清单
+
+[返回分析](README.md) · [原四轴清单](../B5/BOM.md)。下表覆盖升降与装屏改动，冲突项按此页暂停。所有价格、库存、交期及大陆渠道具体可发货尾码均未核。厂商数据用于筛选，未询价、未下单。[米思米中国 NSK 入口](https://www.misumi.com.cn/pr/vona/mech/nsk202002/)供核对大陆渠道。尺寸 mm，扭矩 N·m。
+
+|项目与数量|厂商资料与接口|处理决定|
+|---|---|---|
+|升降减速电机 ×1|[StepperOnline 17HS15-1684S-PG27 图纸](https://www.omc-stepperonline.com/download/17HS15-1684S-PG27.pdf)，42.3 方、机身长40，箱 Ø36×35，D8 外伸20，1.68 A，减速箱允许3、瞬时5，径向100 N、轴向50 N|保留作台架候选。0.39 是裸机保持扭矩。须取实际转速曲线和温升，核低速共振、箱体允许弯矩，禁止直接挂高预紧带。|
+|联轴器 ×1|[NBK MJC-25-RD-8-10](https://www.nbk1560.com/en/products/coupling/couplicon/jaw_type/MJC-RD/)，Ø25×34、每侧轮毂长12、紧定螺钉，额定7.2、最大14.4，零背隙范围仅0.4|两端插入12，负载可能有回差。核 D 面、紧定防滑及 30°C 以上降额，取实际锁紧扭矩与偏差反力。|
+|独立小轴支承 ×2|[NSK 6900ZZC3](https://www.oss.nsk.com/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6900zzc3-apn.html)，10×22×6，C/C₀ 2970/1270 N|最重139.36 N，静比9.11。7厚座，两座同镗，校游隙与轴向定位。|
+|主轴承 ×2|[NSK 6001CM](https://www.oss.nsk.com/kr/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6001cm-apn.html)，12×28×8，5600/2370 N|CM 游隙与配合待核。静比不能代替小角摆动磨损寿命。|
+|定制钢轴各1、键共5、制动轮毂1|[米思米中国 SFHKR 轴材参考](https://www.misumi.com.cn/pdf/fa/2015/p667.pdf#page=1)，S45C h7 系列。主轴 Ø12×226，4×4 键四处。小轴 Ø10×45，3×3×14 键。轮毂孔12、长10、外径23.8 为试排|目录轴不能直接替代分度键槽轴。按材证、磨削及热处理后尺寸验收。轴承段另定公差，定制圆角、挡肩、隔套及锁止。制动原厂转子未定前禁加工。|
+|同步带1、轮各1|HTD 288-3M-9，96齿，30T/60T，孔10/12，节径28.65/57.30，中心距75.1304|几何选型，暂无确认型号或许用拉力。必须复核小轮包角、啮合齿数、齿剪、调张行程和侧挡；CAD 光轮不含齿形。|
+|常闭保持制动 ×1，优先筛选|[mayr 中国 ROBA-stop M](https://www.mayr.com/zh/products/an-quan-zhi-dong-qi/gong-ye-zhi-dong-qi/roba-stop-m~55)，保持型 size 4，8，Ø92，孔10–15|取孔12配置。45轴向、52方孔距、轮毂与电压均未获配置图确认。须核动态扭矩、响应、单次及累计摩擦功。未满足前禁买。|
+|备选制动，数量0|[三木 BXR-08-10-012](https://www.mikipulley.co.jp/cn/electromagnetic-clutches-brakes/offbrakes/holding/bxr)，12，24 V，1.2 kg，A93.5、K27、d20、键6、最大孔25|超 Ø92 且孔不符。需另改承力结构与质量预算，排除直接替换。|
+|被动接挡柱2、缓冲件2|[ACE 中国 TA](https://www.ace-ace.cn/cn/products/automation-control/profile-dampers/tubus-ta/ta.html) · [安装表](https://www.ace-ace.com/media/msimages/pdf/ACE_TUBUS_TA_Operating-Mounting_EN_21_22_0019.pdf#page=3) TA12-5，Ø12×11、M3、压后 Ø15、行程5，2 J，紧急3 J|限位环内径16，仅用4.8行程。额定能量不能直接套用，须查力程曲线、斜触、反弹、循环和螺钉净空。无自锁。|
+|独立防坠器，对照数量0|[SITEMA KRP 25 / KR 025 31](https://www.sitema.de/wp-content/uploads/datenblaetter/en/absturzsicherungen/SITEMA-TI-A12-EN.pdf)，杆25，10 kN|工业直线气动方案与无导轨布局不兼容。未找到已验证能装入本机构的独立旋转锁止器，仍属缺项。|
+|机加工件一套|6061-T6 四臂、双主座、双小轴座、制动桥、两接挡柱、叉架、回转板及垫块。[改件](parts/)|先核孔边距和实体质量。M4 8.8 底脚每件两枚、制动脸四枚为设计假设。盲孔须改底孔攻丝或贯穿锁母，长度和扭矩待定。|
+|显示器1、视频与供电各1|[微雪 27478 原厂图](https://www.waveshare.net/w/upload/d/d0/3.4inch_800x800_LCD_2D.pdf)，背面四 M4，标准 HDMI、独立 USB-C|优先比对外伸≤18的短 HDMI 或转角头、≤21的 USB-C 样件。以实际插头和出线量规复验，勿直接囤线。触控未计。|
+
+先取厂图与样件尺寸并称重，再冻结轴系。优先核制动器和独立锁止路径，然后核带与减速箱。暂缓成套加工和带电测试。
