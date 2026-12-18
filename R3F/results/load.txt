@@ -1,24 +1,24 @@
-Wheel 2.4084 Nm, Ft 52.36 N, resultant 55.72 N
-  main left/right 5.97/49.75 N, mesh-only peak moment 895.45 Nmm, nominal VM incl torsion 13.38 MPa
-  jack left/right 22.94/32.77 N, mesh-only peak moment 458.84 Nmm, nominal VM incl torsion 11.61 MPa
-  wheel 2.408 Nm; clamp total normal demand at mu=.15 2676 N; M4 one/four active 212.9/53.2 N each; one-bolt projected bearing 4.43 MPa
-  pinion 1.204 Nm; clamp total normal demand at mu=.15 1606 N; M4 one/four active 106.4/26.6 N each; one-bolt projected bearing 2.22 MPa
-  arm70 1.686 Nm; clamp total normal demand at mu=.15 1873 N; M4 one/four active 149.0/37.3 N each; one-bolt projected bearing 1.86 MPa
-Wheel 5.9594 Nm, Ft 129.55 N, resultant 137.87 N
-  main left/right 14.77/123.10 N, mesh-only peak moment 2215.72 Nmm, nominal VM incl torsion 33.11 MPa
-  jack left/right 56.77/81.10 N, mesh-only peak moment 1135.38 Nmm, nominal VM incl torsion 28.72 MPa
-  wheel 5.959 Nm; clamp total normal demand at mu=.15 6622 N; M4 one/four active 526.7/131.7 N each; one-bolt projected bearing 10.97 MPa
-  pinion 2.980 Nm; clamp total normal demand at mu=.15 3973 N; M4 one/four active 263.4/65.8 N each; one-bolt projected bearing 5.49 MPa
-  arm70 4.172 Nm; clamp total normal demand at mu=.15 4635 N; M4 one/four active 368.7/92.2 N each; one-bolt projected bearing 4.61 MPa
-Wheel 7.0103 Nm, Ft 152.40 N, resultant 162.18 N
-  main left/right 17.38/144.80 N, mesh-only peak moment 2606.43 Nmm, nominal VM incl torsion 38.95 MPa
-  jack left/right 66.78/95.40 N, mesh-only peak moment 1335.58 Nmm, nominal VM incl torsion 33.78 MPa
-  wheel 7.010 Nm; clamp total normal demand at mu=.15 7789 N; M4 one/four active 619.6/154.9 N each; one-bolt projected bearing 12.91 MPa
-  pinion 3.505 Nm; clamp total normal demand at mu=.15 4674 N; M4 one/four active 309.8/77.5 N each; one-bolt projected bearing 6.45 MPa
-  arm70 4.907 Nm; clamp total normal demand at mu=.15 5452 N; M4 one/four active 433.7/108.4 N each; one-bolt projected bearing 5.42 MPa
-Wheel 11.2000 Nm, Ft 243.48 N, resultant 259.10 N
-  main left/right 27.76/231.34 N, mesh-only peak moment 4164.17 Nmm, nominal VM incl torsion 62.22 MPa
-  jack left/right 106.69/152.41 N, mesh-only peak moment 2133.80 Nmm, nominal VM incl torsion 53.97 MPa
-  wheel 11.200 Nm; clamp total normal demand at mu=.15 12444 N; M4 one/four active 989.9/247.5 N each; one-bolt projected bearing 20.62 MPa
-  pinion 5.600 Nm; clamp total normal demand at mu=.15 7467 N; M4 one/four active 495.0/123.7 N each; one-bolt projected bearing 10.31 MPa
-  arm70 7.840 Nm; clamp total normal demand at mu=.15 8711 N; M4 one/four active 693.0/173.2 N each; one-bolt projected bearing 8.66 MPa
+Wheel 2.4084 Nm, Ft 52.36 N, resultant 55.72 N  /  大轮力矩、切向力、啮合合力
+  main left/right 5.97/49.75 N, mesh-only peak moment 895.45 Nmm, nominal VM incl torsion 13.38 MPa  /  主轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  jack left/right 22.94/32.77 N, mesh-only peak moment 458.84 Nmm, nominal VM incl torsion 11.61 MPa  /  小轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  wheel 2.408 Nm; clamp total normal demand at mu=.15 2676 N; M4 one/four active 212.9/53.2 N each; one-bolt projected bearing 4.43 MPa  /  大轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  pinion 1.204 Nm; clamp total normal demand at mu=.15 1606 N; M4 one/four active 106.4/26.6 N each; one-bolt projected bearing 2.22 MPa  /  小轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  arm70 1.686 Nm; clamp total normal demand at mu=.15 1873 N; M4 one/four active 149.0/37.3 N each; one-bolt projected bearing 1.86 MPa  /  偏载七成的臂力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+Wheel 5.9594 Nm, Ft 129.55 N, resultant 137.87 N  /  大轮力矩、切向力、啮合合力
+  main left/right 14.77/123.10 N, mesh-only peak moment 2215.72 Nmm, nominal VM incl torsion 33.11 MPa  /  主轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  jack left/right 56.77/81.10 N, mesh-only peak moment 1135.38 Nmm, nominal VM incl torsion 28.72 MPa  /  小轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  wheel 5.959 Nm; clamp total normal demand at mu=.15 6622 N; M4 one/four active 526.7/131.7 N each; one-bolt projected bearing 10.97 MPa  /  大轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  pinion 2.980 Nm; clamp total normal demand at mu=.15 3973 N; M4 one/four active 263.4/65.8 N each; one-bolt projected bearing 5.49 MPa  /  小轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  arm70 4.172 Nm; clamp total normal demand at mu=.15 4635 N; M4 one/four active 368.7/92.2 N each; one-bolt projected bearing 4.61 MPa  /  偏载七成的臂力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+Wheel 7.0103 Nm, Ft 152.40 N, resultant 162.18 N  /  大轮力矩、切向力、啮合合力
+  main left/right 17.38/144.80 N, mesh-only peak moment 2606.43 Nmm, nominal VM incl torsion 38.95 MPa  /  主轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  jack left/right 66.78/95.40 N, mesh-only peak moment 1335.58 Nmm, nominal VM incl torsion 33.78 MPa  /  小轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  wheel 7.010 Nm; clamp total normal demand at mu=.15 7789 N; M4 one/four active 619.6/154.9 N each; one-bolt projected bearing 12.91 MPa  /  大轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  pinion 3.505 Nm; clamp total normal demand at mu=.15 4674 N; M4 one/four active 309.8/77.5 N each; one-bolt projected bearing 6.45 MPa  /  小轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  arm70 4.907 Nm; clamp total normal demand at mu=.15 5452 N; M4 one/four active 433.7/108.4 N each; one-bolt projected bearing 5.42 MPa  /  偏载七成的臂力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+Wheel 11.2000 Nm, Ft 243.48 N, resultant 259.10 N  /  大轮力矩、切向力、啮合合力
+  main left/right 27.76/231.34 N, mesh-only peak moment 4164.17 Nmm, nominal VM incl torsion 62.22 MPa  /  主轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  jack left/right 106.69/152.41 N, mesh-only peak moment 2133.80 Nmm, nominal VM incl torsion 53.97 MPa  /  小轴左右支反力、仅齿力弯矩峰值、含扭转的名义等效应力
+  wheel 11.200 Nm; clamp total normal demand at mu=.15 12444 N; M4 one/four active 989.9/247.5 N each; one-bolt projected bearing 20.62 MPa  /  大轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  pinion 5.600 Nm; clamp total normal demand at mu=.15 7467 N; M4 one/four active 495.0/123.7 N each; one-bolt projected bearing 10.31 MPa  /  小轮力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力
+  arm70 7.840 Nm; clamp total normal demand at mu=.15 8711 N; M4 one/four active 693.0/173.2 N each; one-bolt projected bearing 8.66 MPa  /  偏载七成的臂力矩、指定摩擦系数下夹紧总法向力需求、单颗或四颗承载时每颗螺钉受力、单颗承载时孔壁投影压力

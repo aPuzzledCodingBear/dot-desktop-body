@@ -1,5 +1,5 @@
-STEP complete circle D183.0, circumference 574.911 mm
-STEP complete circle D184.0, circumference 578.053 mm
-STEP 201 solids. No old guard components.
-24 connected volume meshes within 245 mm per dimension.
-Bilingual purchasing rows 34.
+STEP complete circle D183.0, circumference 574.911 mm  /  STEP 完整圆周，直径及周长
+STEP complete circle D184.0, circumference 578.053 mm  /  STEP 完整圆周，直径及周长
+STEP 201 solids. No old guard components.  /  STEP 实体数，旧侧板已移除
+24 connected volume meshes within 245 mm per dimension.  /  各网格均为单个连通体，三向尺寸在限值内
+Bilingual purchasing rows 34.  /  双语采购行数

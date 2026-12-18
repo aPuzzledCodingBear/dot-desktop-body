@@ -1,15 +1,15 @@
-PLA gross g 3661.9918154693232
-4 arms g 356.96348178188725
-Brake assumption g 500 mass by group g {'arm24': 619.96, 'arm68': 157.25, 'basePinion': 19.36, 'deck': 2677.36, 'fixed': 3920.27, 'fork': 420.17, 'head': 719.98, 'lid': 3.38, 'pinion': 115.98, 'wrist': 524.31}
-Upper kg 1.6678454428898768 upper + 150 g harness and unmodelled hardware kg 1.8178454428898767
-sample count 882 total kg 9.328009475165294 max COM radial mm 14.573252795183356 Z range 135.8946719602953 144.36649180944872 min tip N at 608, board unrestrained 24.75706370918843
-Max upper lateral offset mm 6.054128560798688 head gravity moment upper bound Nm 0.1471366322118967
-Max lift static Nm 1.9085999014302704 horizontal x2 Nm 5.219362114951362
-Brake assumption g 1200 mass by group g {'arm24': 619.96, 'arm68': 157.25, 'basePinion': 19.36, 'deck': 3377.36, 'fixed': 3920.27, 'fork': 420.17, 'head': 719.98, 'lid': 3.38, 'pinion': 115.98, 'wrist': 524.31}
-Upper kg 1.6678454428898768 upper + 150 g harness and unmodelled hardware kg 1.8178454428898767
-sample count 882 total kg 10.028009475165295 max COM radial mm 12.231645429577084 Z range 138.34518118136444 146.2256300401838 min tip N at 608, board unrestrained 27.11727845587963
-Max upper lateral offset mm 6.054128560798688 head gravity moment upper bound Nm 0.1471366322118967
-Max lift static Nm 1.9085999014302704 horizontal x2 Nm 5.219362114951362
-upper kg 1.8178454428898767 shoulder stop Nm 2.108374795023532 PG27 Nm 1.1713193305686287 double static Nm 5.219362114951362 free angle in 20ms deg 1.4711109580984711 fall J 0.8597178883365001 4.8 linear one post N 358.2157868068751
-upper kg 2.108 shoulder stop Nm 2.4084222807621165 PG27 Nm 1.338012378201176 double static Nm 5.959430328316441 free angle in 20ms deg 1.4668198958009246 fall J 0.9816425482098201 4.8 linear one post N 409.01772842075843
-upper kg 2.52 shoulder stop Nm 2.8344695755401874 PG27 Nm 1.5747053197445484 double static Nm 7.010277528316442 free angle in 20ms deg 1.4623278213849866 fall J 1.154767383360153 4.8 linear one post N 481.1530764000638
+PLA gross g 3661.9918154693232  /  PLA 实体估重
+4 arms g 356.96348178188725  /  四臂实体估重
+Brake assumption g 500 mass by group g {'arm24': 619.96, 'arm68': 157.25, 'basePinion': 19.36, 'deck': 2677.36, 'fixed': 3920.27, 'fork': 420.17, 'head': 719.98, 'lid': 3.38, 'pinion': 115.98, 'wrist': 524.31}  /  制动器假设质量与运动组质量
+Upper kg 1.6678454428898768 upper + 150 g harness and unmodelled hardware kg 1.8178454428898767  /  上部质量及加入线束与未建模硬件余量后的质量
+sample count 882 total kg 9.328009475165294 max COM radial mm 14.573252795183356 Z range 135.8946719602953 144.36649180944872 min tip N at 608, board unrestrained 24.75706370918843  /  姿态数、总质量、重心最大径向偏距及高度范围、底板未夹紧时指定高度的最小倾覆力
+Max upper lateral offset mm 6.054128560798688 head gravity moment upper bound Nm 0.1471366322118967  /  上部最大横向偏距与头部重力矩上界
+Max lift static Nm 1.9085999014302704 horizontal x2 Nm 5.219362114951362  /  最大升降静力矩与水平位双倍静力矩
+Brake assumption g 1200 mass by group g {'arm24': 619.96, 'arm68': 157.25, 'basePinion': 19.36, 'deck': 3377.36, 'fixed': 3920.27, 'fork': 420.17, 'head': 719.98, 'lid': 3.38, 'pinion': 115.98, 'wrist': 524.31}  /  制动器假设质量与运动组质量
+Upper kg 1.6678454428898768 upper + 150 g harness and unmodelled hardware kg 1.8178454428898767  /  上部质量及加入线束与未建模硬件余量后的质量
+sample count 882 total kg 10.028009475165295 max COM radial mm 12.231645429577084 Z range 138.34518118136444 146.2256300401838 min tip N at 608, board unrestrained 27.11727845587963  /  姿态数、总质量、重心最大径向偏距及高度范围、底板未夹紧时指定高度的最小倾覆力
+Max upper lateral offset mm 6.054128560798688 head gravity moment upper bound Nm 0.1471366322118967  /  上部最大横向偏距与头部重力矩上界
+Max lift static Nm 1.9085999014302704 horizontal x2 Nm 5.219362114951362  /  最大升降静力矩与水平位双倍静力矩
+upper kg 1.8178454428898767 shoulder stop Nm 2.108374795023532 PG27 Nm 1.1713193305686287 double static Nm 5.219362114951362 free angle in 20ms deg 1.4711109580984711 fall J 0.8597178883365001 4.8 linear one post N 358.2157868068751  /  上部质量、肩停机矩、减速箱端需求、双倍静力矩、自由下落角、跌落能量、单柱线性压缩峰力
+upper kg 2.108 shoulder stop Nm 2.4084222807621165 PG27 Nm 1.338012378201176 double static Nm 5.959430328316441 free angle in 20ms deg 1.4668198958009246 fall J 0.9816425482098201 4.8 linear one post N 409.01772842075843  /  上部质量、肩停机矩、减速箱端需求、双倍静力矩、自由下落角、跌落能量、单柱线性压缩峰力
+upper kg 2.52 shoulder stop Nm 2.8344695755401874 PG27 Nm 1.5747053197445484 double static Nm 7.010277528316442 free angle in 20ms deg 1.4623278213849866 fall J 1.154767383360153 4.8 linear one post N 481.1530764000638  /  上部质量、肩停机矩、减速箱端需求、双倍静力矩、自由下落角、跌落能量、单柱线性压缩峰力

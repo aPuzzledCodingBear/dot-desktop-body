@@ -1,2 +1,2 @@
-1301-0016-0010 bore 10, pilot 14, 16 square four D4 axes, axial 9.010, sampled radial max 19.912 mm
-1301-0016-0012 bore 12, pilot 14, 16 square four D4 axes, axial 10.010, sampled radial max 19.911 mm
+1301-0016-0010 bore 10, pilot 14, 16 square four D4 axes, axial 9.010, sampled radial max 19.912 mm  /  轮毂型号、轴孔、止口、正方形四孔孔距与孔径、轴向长度、采样最大半径
+1301-0016-0012 bore 12, pilot 14, 16 square four D4 axes, axial 10.010, sampled radial max 19.911 mm  /  轮毂型号、轴孔、止口、正方形四孔孔距与孔径、轴向长度、采样最大半径
