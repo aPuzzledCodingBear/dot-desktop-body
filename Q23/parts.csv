@@ -1,0 +1,50 @@
+name,qty,material,colour,x,y,z,volume_ok,solid_g
+01_Back,1,PLA,warm white,156.0,183.94,21.75,True,91.89
+04_LCD_Key1,1,PLA,black,11.98,10.83,24.2,True,1.14
+04_LCD_Key2,1,PLA,black,11.56,11.53,24.2,True,1.14
+04_LCD_Key3,1,PLA,black,11.98,10.83,24.2,True,1.14
+04_LCD_Key4,1,PLA,black,11.56,11.53,24.2,True,1.14
+01_Cowl,1,PLA,black,183.99,183.98,86.0,True,300.5
+06_CameraGate,1,PLA,warm white,46.5,10.55,50.8,True,3.15
+09_ShutterPin_DRY,1,PLA,warm white,44.35,3.7,3.7,True,0.18
+10_Shutter,1,PLA,red,28.0,30.5,6.0,True,3.38
+K14_Speaker_grille,1,PLA,warm white,28.47,3.3,28.48,True,2.02
+K15_Red_MIC_HARD_OFF_Drawer,1,PLA,red,25.0,33.2,14.0,True,4.46
+K01_Yaw_D8_Pinion,1,PLA,warm white,26.62,26.62,8.0,True,4.24
+K02_Base_floor,1,PLA,warm white,194.9,194.84,26.25,True,204.47
+K16_Base_rear_open_cable_guide,1,PLA,warm white,31.0,11.85,23.0,True,5.51
+K17_Head_rear_open_cable_guide,1,PLA,warm white,28.5,10.9,28.11,True,2.8
+J02_Yaw_hollow_pin,1,PLA,warm white,36.0,35.99,36.5,True,15.55
+J03_Yaw_keeper_-1,1,PLA,warm white,17.5,9.0,2.8,True,0.32
+J03_Yaw_keeper_1,1,PLA,warm white,17.5,9.0,2.8,True,0.32
+J05_Wrist_mono,1,PLA,warm white,178.0,84.0,33.4,True,187.87
+J07_Pivot_B-1_14,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_B-1_14,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+J07_Pivot_T-1_14,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_T-1_14,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+J07_Pivot_B-1_62,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_B-1_62,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+J07_Pivot_T-1_62,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_T-1_62,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+K05_Lift_hex_drive,1,PLA,warm white,65.5,25.2,39.59,True,21.27
+K06_Lift_plain_hex_sleeve_57,1,PLA,warm white,8.85,18.89,18.9,True,0.99
+K06_Lift_plain_hex_sleeve_83,1,PLA,warm white,8.85,18.89,18.9,True,0.99
+K07_Lift_drive_keeper,1,PLA,warm white,13.0,25.32,19.77,True,0.71
+J07_Pivot_T1_14,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_T1_14,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+J07_Pivot_B1_62,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_B1_62,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+J07_Pivot_T1_62,1,PLA,warm white,48.9,20.0,19.99,True,9.9
+J08_Cross_key_T1_62,1,PLA,warm white,5.8,27.4,3.55,True,0.42
+J10_Neck_yoke,1,PLA,warm white,222.74,225.7,128.9,True,245.23
+K10_Pan_cage_gate,1,PLA,warm white,31.5,8.2,4.5,True,1.44
+J12_Pitch_pin_1,1,PLA,warm white,39.9,21.99,22.0,True,10.58
+J13_Pitch_key_1,1,PLA,warm white,5.8,29.4,3.55,True,0.45
+K11_Pitch_hex_horn_adapter,1,PLA,warm white,34.0,19.8,19.8,True,10.55
+K12_Pitch_plain_hex_sleeve,1,PLA,warm white,9.0,22.19,22.2,True,1.39
+K13_Pitch_cage_gate,1,PLA,warm white,4.0,27.0,8.0,True,1.07
+J06_Rib_link_-1_62,1,PLA,warm white,93.89,74.73,32.9,True,50.88
+J06_Rib_link_1_62,1,PLA,warm white,93.89,74.73,32.9,True,50.88
+FRONT_YOKE_WITH_COAXIAL_ARMS,1,PLA,warm white,156.0,108.0,42.73,True,155.88
+DECK_TWIN_CATCH_WITH_ACTUATOR_CRADLE,1,PLA,warm white,243.25,195.96,144.52,True,866.64
+J01_Base,1,PLA,warm white,210.0,209.94,106.8,True,871.95
