@@ -1,0 +1,90 @@
+{
+  "net_J": 0.1731375,
+  "one_of_two_loss_sag_mm": 11.358947368421056,
+  "pan_drop": [
+    {
+      "extra_energy_fraction": 0,
+      "stroke_mm": 1,
+      "equivalent_speed_ms": 0.15,
+      "N": 502.7220000000001,
+      "MPa": 23.527389600000003
+    },
+    {
+      "extra_energy_fraction": 0,
+      "stroke_mm": 2,
+      "equivalent_speed_ms": 0.15,
+      "N": 272.94300000000004,
+      "MPa": 12.773732400000002
+    },
+    {
+      "extra_energy_fraction": 0,
+      "stroke_mm": 4,
+      "equivalent_speed_ms": 0.15,
+      "N": 158.0535,
+      "MPa": 7.396903800000001
+    },
+    {
+      "extra_energy_fraction": 0.25,
+      "stroke_mm": 1,
+      "equivalent_speed_ms": 0.248695459987073,
+      "N": 589.2907500000001,
+      "MPa": 27.578807100000006
+    },
+    {
+      "extra_energy_fraction": 0.25,
+      "stroke_mm": 2,
+      "equivalent_speed_ms": 0.248695459987073,
+      "N": 316.22737500000005,
+      "MPa": 14.799441150000002
+    },
+    {
+      "extra_energy_fraction": 0.25,
+      "stroke_mm": 4,
+      "equivalent_speed_ms": 0.248695459987073,
+      "N": 179.69568750000002,
+      "MPa": 8.409758175
+    },
+    {
+      "extra_energy_fraction": 0.5,
+      "stroke_mm": 1,
+      "equivalent_speed_ms": 0.3181176883424806,
+      "N": 675.8595,
+      "MPa": 31.6302246
+    },
+    {
+      "extra_energy_fraction": 0.5,
+      "stroke_mm": 2,
+      "equivalent_speed_ms": 0.3181176883424806,
+      "N": 359.51175,
+      "MPa": 16.8251499
+    },
+    {
+      "extra_energy_fraction": 0.5,
+      "stroke_mm": 4,
+      "equivalent_speed_ms": 0.3181176883424806,
+      "N": 201.33787500000003,
+      "MPa": 9.42261255
+    },
+    {
+      "extra_energy_fraction": 1,
+      "stroke_mm": 1,
+      "equivalent_speed_ms": 0.42414352202141115,
+      "N": 848.9970000000002,
+      "MPa": 39.733059600000004
+    },
+    {
+      "extra_energy_fraction": 1,
+      "stroke_mm": 2,
+      "equivalent_speed_ms": 0.42414352202141115,
+      "N": 446.0805000000001,
+      "MPa": 20.876567400000006
+    },
+    {
+      "extra_energy_fraction": 1,
+      "stroke_mm": 4,
+      "equivalent_speed_ms": 0.42414352202141115,
+      "N": 244.62225,
+      "MPa": 11.4483213
+    }
+  ]
+}
