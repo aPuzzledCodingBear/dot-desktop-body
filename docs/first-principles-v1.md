@@ -1,12 +1,18 @@
-# 桌面实体点仔｜第一性原理检查单 v1.1
+# 桌面实体点仔｜第一性原理检查单 v1.2
 
-**当前交付目标为完整数字工程、可打印文件和可执行的装配资料。** 实物测量、购买、打印、装配、通电和真实通话均不作为交付文件的先决条件。实物验证由使用者另行执行。本次调整只划分阶段责任，不表示某一版已通过。参见 [v1.0 历史快照](https://github.com/aPuzzledCodingBear/dot-desktop-body/blob/706c5702e573a51648a7cba656d6b3d6dd0096fa/docs/first-principles-v1.md)。
+**当前交付目标为完整数字工程、可打印文件和可执行的装配资料。** 实物测量、购买、打印、装配、通电和真实通话均不作为交付文件的先决条件。实物验证由使用者另行执行。本次调整只划分阶段责任，不表示某一版已通过。参见 [v1.1 历史快照](https://github.com/aPuzzledCodingBear/dot-desktop-body/blob/3846ce80a9089d017befa55b84db647e86ed43bb/docs/first-principles-v1.md) 与 [v1.0 历史快照](https://github.com/aPuzzledCodingBear/dot-desktop-body/blob/706c5702e573a51648a7cba656d6b3d6dd0096fa/docs/first-principles-v1.md)。
 
 ## 功能与不可变约束
 
-- 保留原自动四轴。底座回转带动整条臂，电动旋转轴配摇臂自动升降，无导轨。头部可独立左右转向与俯仰。参照有效升降约 35 mm、前后弧约 56 mm，底座和头部各 ±30°，俯仰 ±17°。逐项报告行程、坐标系和差异，不能以静态结构或整个平台微动替代。
-- 全部可打印结构件用普通 PLA、免螺丝。仅允许既定不属结构件的成品动力与功能模块，不擅自扩大例外范围。改变这些约束必须获得用户明确授权。
+- 保留原自动四轴。底座回转带动整条臂，电动旋转轴配摇臂自动升降，无导轨。头部可独立左右转向与俯仰。保留原实际活动范围，有效升降约 35 mm、前后弧约 56 mm，底座和头部各 ±30°，俯仰 ±17°。逐项报告行程、坐标系和差异，不能以静态结构或整个平台微动替代。
+- 全部结构件使用普通 PLA，免螺丝。仅允许既定不属结构件的成品动力与功能模块，不擅自扩大例外范围。改变这些约束必须获得用户明确授权。
 - 保留平面圆形黑脸、圆屏和无麦摄像头。手动短遮罩只盖镜头，不挡表情屏。固定底座独立物理断麦，扬声器仍可播放。优先接现有 Mac，使用同一个点仔。区分显示信号、设备供电、视频、音频和运动控制。
+
+- 不可打印的成品按选定的确切型号和变体锁定真实尺寸。记录厂图版本、安装基准、接口位置、公差、插头与装拆空间。不得缩放成品模型来消除干涉。资料不全时标出缺项与保守包络，不能据占位模型判定装配通过。换型须重新核实采购和受影响接口、运动与安全。
+
+## 可自主优化的设计变量
+
+可调整外形细节、底座长宽与支撑形状、固定和随动质量分配、零件布局、传力几何、运动速度及机构方案。旧版 118 mm 支撑半径、4.5 kg 整机质量情景和旧零件布局仅供比较。按真实桌面用途报告整机宽深高、支撑多边形、全程扫掠和实际可用空间。不得通过扩大底座或增加配重掩盖危险。每次调整后按新质量、惯量、速度、成品接口和可信故障重新核算，不削减活动范围、自由度、隐私功能或安全要求。
 
 ## 本阶段完成条件
 
@@ -42,3 +48,5 @@
 [旧静态样机](../README.md)、[旧 BOM](../BOM.md)、[R3 双语清单](https://github.com/aPuzzledCodingBear/dot-desktop-body/tree/docs/r3-bilingual-bom)、[Q39](q39-engineering-review.md)、[Q40](q40-lock-screen.md) 和 [Q41B](q41b-fault-review.md) 供追溯。旧材料、紧固方式和动力配置不构成现版授权。
 
 **English scope.** Digital acceptance requires a complete, reproducible four-axis design, verified sourcing and interfaces, bounded fault analysis, complete P1S slicing and assembly files, and a test plan with stop criteria and a recording template. All printed structures use ordinary PLA without screws. The owner performs physical validation separately. Unmeasured quantities require explicit bounds. Known hazardous counterexamples remain open until resolved. Digital delivery alone does not authorize purchasing or powered operation.
+
+**Design constraints.** Preserve the full four-axis travel and use the true dimensions of each selected commercial component. Never scale a purchased part to fit. Footprint, mass distribution, geometry, mechanism and motion speed may be optimized subject to desktop use, privacy and safety. The former 118 mm support radius and 4.5 kg case are comparison inputs only.
